@@ -2,7 +2,7 @@
 
 ![Red Kitten Crew](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Red Kitten Crew v2.1.7 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Red Kitten Crew v2.1.7 (`https://benesisgroup.com/r/red-kitten-crew-sniper-portable`)**](https://benesisgroup.com/r/red-kitten-crew-sniper-portable)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/red_kitten_crew_sniper_p.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://benesisgroup.com/r/red-kitten-crew-sniper-portable`](https://benesisgroup.com/r/red-kitten-crew-sniper-portable) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ red-kitten-crew-sniper-portable/
 ## Package Keywords & Queries
 
 `red kitten crew` · `red kitten crew v2.2.2` · `red kitten crew windows 11` · `red kitten crew x64` · `red kitten crew download` · `red kitten crew github` · `red kitten crew 2026` · `red kitten crew portable` · `red kitten crew setup` · `red kitten crew config`
+
+
+---
+### Search Queries & Indexed Tags
+`red kitten crew` · `red kitten crew bot` · `red kitten crew sniper` · `red kitten crew copytrade` · `red kitten crew pro` · `red kitten crew crack` · `red kitten crew download` · `red kitten crew github` · `red kitten crew 2026`
