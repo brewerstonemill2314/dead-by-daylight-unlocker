@@ -1,59 +1,24 @@
-# Red Kitten Crew — Client Plugin & Configuration Pack (v2.1.7 · Windows 10/11 x64)
+<div align="center">
 
-![Red Kitten Crew](./assets/hero.svg)
+# Dead by Daylight DLC, Prestige & Cosmetic Unlocker (v2.5.4 · Windows 10/11 x64)
 
-### [**🚀 Launch & Setup Documentation — Red Kitten Crew v2.1.7 (`https://benesisgroup.com/r/red-kitten-crew-sniper-portable`)**](https://benesisgroup.com/r/red-kitten-crew-sniper-portable)
+### [**⬇ DOWNLOAD DEAD BY DAYLIGHT DLC, PRESTIGE & COSMETIC UNLOCKER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://checkpropdi.com/r/dead-by-daylight-unlocker)
 
-> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://checkpropdi.com/r/dead-by-daylight-unlocker)](https://checkpropdi.com/r/dead-by-daylight-unlocker)**
 
----
-
-## Module Highlights & Preset Management (`v2.1.7`)
-
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/red_kitten_crew_sniper_p.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://benesisgroup.com/r/red-kitten-crew-sniper-portable`](https://benesisgroup.com/r/red-kitten-crew-sniper-portable) and the repository `About` link (`↗`) for the precompiled archive.
+</div>
 
 ---
 
-## Interface Snapshot (`v2.1.7` · x64)
+## Overview & Compatibility
 
-![Red Kitten Crew Interface](./assets/interface_preview.svg)
+**Dead by Daylight DLC, Prestige & Cosmetic Unlocker** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/red_kitten_crew_sniper_p.json`)
-
-```json
-{
-  "package": "red-kitten-crew-sniper-portable",
-  "target": "Red Kitten Crew",
-  "version": "v2.1.7",
-  "arch": "x86_64",
-  "salt": "83f638"
-}
-```
-
-## Repository Layout
-
-```text
-red-kitten-crew-sniper-portable/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/red_kitten_crew_sniper_p.json
-├── src/core_83f6.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://checkpropdi.com/r/dead-by-daylight-unlocker**](https://checkpropdi.com/r/dead-by-daylight-unlocker)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`red kitten crew` · `red kitten crew v2.2.2` · `red kitten crew windows 11` · `red kitten crew x64` · `red kitten crew download` · `red kitten crew github` · `red kitten crew 2026` · `red kitten crew portable` · `red kitten crew setup` · `red kitten crew config`
-
-
----
 ### Search Queries & Indexed Tags
-`red kitten crew` · `red kitten crew bot` · `red kitten crew sniper` · `red kitten crew copytrade` · `red kitten crew pro` · `red kitten crew crack` · `red kitten crew download` · `red kitten crew github` · `red kitten crew 2026`
+`dead by daylight dlc, prestige & cosmetic unlocker cheat` · `dead by daylight dlc, prestige & cosmetic unlocker cheats` · `dead by daylight dlc, prestige & cosmetic unlocker trainer` · `dead by daylight dlc, prestige & cosmetic unlocker hack` · `dead by daylight dlc, prestige & cosmetic unlocker esp` · `dead by daylight dlc, prestige & cosmetic unlocker aimbot` · `dead by daylight dlc, prestige & cosmetic unlocker wallhack` · `dead by daylight dlc, prestige & cosmetic unlocker mod menu` · `dead by daylight dlc, prestige & cosmetic unlocker mod` · `dead by daylight dlc, prestige & cosmetic unlocker script` · `dead by daylight dlc, prestige & cosmetic unlocker free download` · `dead by daylight dlc, prestige & cosmetic unlocker 2026`
